@@ -1,0 +1,58 @@
+# ========================================
+# Node dependencies
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ========================================
+# Build outputs
+/build
+/dist
+/.next
+/.nuxt
+/.output
+
+# ========================================
+# Env files
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# ========================================
+# Logs
+logs
+*.log
+logs/*
+*.pid
+*.seed
+*.pid.lock
+
+# ========================================
+# Coverage / Testing
+/coverage
+/.nyc_output
+/jest-html-reporters-*.html
+
+# ========================================
+# System files
+.DS_Store
+Thumbs.db
+
+# ========================================
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+
+# ========================================
+# Optional caches
+.cache/
+.parcel-cache/
+.next/
+out/
+.tmp/
+.temp/
