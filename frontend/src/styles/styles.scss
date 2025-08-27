@@ -1,0 +1,12 @@
+@use 'sass:color';
+@use './variables';
+@use './base';
+@use './form';
+@use './common';
+@use 'bootstrap/scss/bootstrap';
+
+$fa-font-path: '@fortawesome/fontawesome-free-webfonts/webfonts';
+@use '@fortawesome/fontawesome-free-webfonts/scss/fontawesome.scss';
+@use '@fortawesome/fontawesome-free-webfonts/scss/fa-solid.scss';
+@use '@fortawesome/fontawesome-free-webfonts/scss/fa-regular.scss';
+@use '@fortawesome/fontawesome-free-webfonts/scss/fa-brands.scss';

@@ -1,0 +1,25 @@
+@use "../../styles/common";
+@use "../../styles/variables";
+@use "sass:color";
+
+.header-container {
+    z-index: 99;
+    display: flex;
+    justify-content: space-between;
+    background-color: variables.$colormain;
+    color: variables.$common-text-color;
+    height: 40px;
+    position: relative;
+    .btn-logout {
+        color: variables.$common-text-color;
+        line-height: 40px;
+        height: 40px;
+        padding: 0 10px;
+        &:hover {
+            background-color: color.adjust(variables.$colormain, $lightness: 5%);
+        }
+        i {
+            font-size: variables.$base-size + 1px;
+        }
+    }
+}

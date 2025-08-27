@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="/bootstrap/dist/css/bootstrap.min.css">
+  <script src="/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+  <title>Display CRUD</title>
+</head>
+
+<body>
+  <div class="container">
+    <table class="table table-striped">
+      <thead>
+        <tr class="table-dark">
+          <th scope="col">Email</th>
+          <th scope="col">Full Name</th>
+          <th scope="col">Address</th>
+          <th scope="col">Phone Number</th>
+          <th scope="col">Actions</th>
+        </tr>
+      </thead>
+      <tbody class="table-group-divider">
+        <% for(var i=0; i < dataTable.length; i++) { %>
+        <tr>
+          <td> <%= dataTable[i].email %> </td>
+          <td> <%= dataTable[i].fullName %> </td>
+          <td> <%= dataTable[i].address %> </td>
+          <td> <%= dataTable[i].phoneNumber %> </td>
+          <td>
+            <form action="/edit-crud?id=<%= dataTable[i].id %>" method="post" class="d-inline">
+              <button class="btn btn-primary btn-edit" type="submit">Edit</button>
+            </form>
+            <form action="/delete-crud?id=<%= dataTable[i].id %>" method="post" class="d-inline">
+              <button class="btn btn-danger btn-delete" type="submit">Delete</button>
+            </form>
+          </td>
+        </tr>
+        <% } %>
+      </tbody>
+    </table>
+
+  </div>
+</body>
+
+</html>

@@ -4,12 +4,13 @@
   "description": "This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).",
   "main": "index.js",
   "dependencies": {
-    "concurrently": "^9.2.0",
+    "concurrently": "^6.5.1",
     "nodemon": "^3.1.10"
   },
-  "devDependencies": {},
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "start": "node --experimental-abortcontroller ./node_modules/concurrently/bin/concurrently.js \"npm run server\" \"npm run client\"",
+    "server": "cd backend && npm start",
+    "client": "cd frontend && npm start"
   },
   "keywords": [],
   "author": "",
